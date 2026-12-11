@@ -233,7 +233,7 @@
 .cstat-top > .ci-ring, .cstat-top > .cstat-badge { position: absolute; top: 12px; right: 12px; }
 .cstat-label { padding: 0 6px; font-size: 13.5px; text-wrap: balance; }
 .cstat-value { justify-content: center; }
-.cstat-value strong { font-size: 32px; }
+.cstat-value strong { font-size: clamp(20px, 15cqi, 32px); }
 .cstat-sub { max-width: 28ch; text-wrap: balance; }
 .cstat-barwrap { width: 100%; justify-items: center; }
 .cstat-barwrap .cstat-bar { width: 100%; }
