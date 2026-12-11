@@ -78,20 +78,20 @@
 .pa-pagina-barra i { width: 7px; height: 7px; border-radius: 50%; background: #dfe4ee; }
 .pa-pagina-barra span { margin-left: 8px; font-size: 10.5px; color: #8a94a8; font-family: var(--fonte-codigo); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pa-pagina-corpo { display: grid; justify-items: center; gap: 3px; padding: 16px 16px 18px; text-align: center; }
-.pa-pagina-logo { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 4px; background: linear-gradient(135deg, #4d7bff, #1340d8); color: #fff; font-weight: 800; font-size: 16px; }
+.pa-pagina-logo { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 4px; background: linear-gradient(135deg, #2fbf92, #0a211d); color: #fff; font-weight: 800; font-size: 16px; }
 .pa-pagina-corpo strong { font-size: 17px; letter-spacing: -0.01em; max-width: 100%; overflow-wrap: anywhere; }
 .pa-pagina-corpo small { font-size: 12px; color: #5b6578; }
 .pa-pagina-onde { display: inline-flex; align-items: center; gap: 4px; }
 .pa-pagina-botoes { display: flex; gap: 6px; margin-top: 10px; }
-.pa-pagina-botoes span { display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: #eef3ff; color: #1f56ff; }
-.pa-pagina-botoes span.is-pri { background: #1f56ff; color: #fff; }
+.pa-pagina-botoes span { display: inline-flex; align-items: center; gap: 4px; padding: 6px 12px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: #eef3ff; color: #0e8a67; }
+.pa-pagina-botoes span.is-pri { background: #0e8a67; color: #fff; }
 .pa-selo {
   position: absolute; top: -12px; right: -14px; display: inline-flex; align-items: center; gap: 5px;
   padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 700;
   background: #fff; color: #0f9d63; box-shadow: 0 10px 20px -10px rgba(0, 0, 0, 0.45);
   animation: nv-sobe 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-.pa-selo.is-baixo { position: static; margin-top: 14px; color: #1f56ff; }
+.pa-selo.is-baixo { position: static; margin-top: 14px; color: #0e8a67; }
 
 /* Arte: semana */
 .pa-semana { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
@@ -101,10 +101,10 @@
 }
 .pa-semana-dia strong { font-size: 13px; }
 .pa-semana-dia span { font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.pa-semana-dia i { width: 2px; height: 16px; border-radius: 2px; background: color-mix(in srgb, #1f56ff 30%, transparent); }
+.pa-semana-dia i { width: 2px; height: 16px; border-radius: 2px; background: color-mix(in srgb, #0e8a67 30%, transparent); }
 .pa-semana-dia .is-off { font-weight: 500; font-size: 11px; margin-top: 18px; }
 .pa-semana-dia.is-on { background: #fff; color: #0f172a; transform: translateY(-4px); box-shadow: 0 18px 30px -18px rgba(5, 20, 80, 0.8); }
-.pa-semana-dia.is-on strong { color: #1f56ff; }
+.pa-semana-dia.is-on strong { color: #0e8a67; }
 
 /* Arte: equipe */
 .pa-fotos { display: flex; justify-content: center; }
@@ -115,7 +115,7 @@
   width: 140px; display: grid; justify-items: center; gap: 3px; padding: 14px 10px; border-radius: 18px; background: #fff; color: #0f172a; text-align: center;
   box-shadow: 0 20px 34px -20px rgba(5, 20, 80, 0.8); animation: nv-sobe 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
-.pa-time-pessoa span { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 4px; background: linear-gradient(135deg, #4d7bff, #1340d8); color: #fff; font-weight: 800; }
+.pa-time-pessoa span { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 4px; background: linear-gradient(135deg, #2fbf92, #0a211d); color: #fff; font-weight: 800; }
 .pa-time-pessoa strong { font-size: 13px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pa-time-pessoa small { font-size: 11.5px; color: #5b6578; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pa-time-mais { padding: 8px 12px; border-radius: 999px; background: rgba(255, 255, 255, 0.18); font-weight: 700; }
@@ -134,7 +134,7 @@
 .pa-arte:has(.pa-arquivos) { grid-auto-flow: row; }
 .pa-arquivos { display: grid; gap: 8px; width: min(380px, 92%); }
 .pa-arquivo { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; background: #fff; color: #0f172a; box-shadow: 0 18px 30px -20px rgba(5, 20, 80, 0.8); animation: nv-sobe 320ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
-.pa-arquivo svg { color: #1f56ff; flex: none; }
+.pa-arquivo svg { color: #0e8a67; flex: none; }
 .pa-arquivo span { display: grid; min-width: 0; text-align: left; }
 .pa-arquivo strong { font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pa-arquivo small { font-size: 11px; color: #5b6578; font-family: var(--fonte-codigo); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

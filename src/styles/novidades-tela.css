@@ -3,11 +3,11 @@
    tudo que se mexe usa transform/opacity; a cor da luz de fundo muda por cena
    com transição de variável (sem re-render, sem blur animado).
    ========================================================================== */
-@property --nt-c1 { syntax: "<color>"; inherits: true; initial-value: #2f5bff; }
+@property --nt-c1 { syntax: "<color>"; inherits: true; initial-value: #12a175; }
 @property --nt-c2 { syntax: "<color>"; inherits: true; initial-value: #7c3aed; }
 
 .nt {
-  --nt-c1: #2f5bff;
+  --nt-c1: #12a175;
   --nt-c2: #7c3aed;
   --mx: 0;
   --my: 0;
@@ -17,7 +17,7 @@
   display: grid;
   grid-template-rows: auto 1fr auto;
   overflow: hidden;
-  background: #050a1c;
+  background: #04120e;
   color: #fff;
   outline: none;
   transition: --nt-c1 900ms ease, --nt-c2 900ms ease;
@@ -26,13 +26,13 @@
 @keyframes nt-abre { from { opacity: 0; } }
 
 .nt.cena-coracao { --nt-c1: #ff2d55; --nt-c2: #7f1d3a; }
-.nt.cena-arcada { --nt-c1: #f5b8c4; --nt-c2: #3b5bff; }
+.nt.cena-arcada { --nt-c1: #f5b8c4; --nt-c2: #0e8a67; }
 .nt.cena-fisio { --nt-c1: #14b8a6; --nt-c2: #2563eb; }
-.nt.cena-bpa { --nt-c1: #2f5bff; --nt-c2: #06b6d4; }
-.nt.cena-recepcao { --nt-c1: #8b5cf6; --nt-c2: #2f5bff; }
+.nt.cena-bpa { --nt-c1: #12a175; --nt-c2: #06b6d4; }
+.nt.cena-recepcao { --nt-c1: #8b5cf6; --nt-c2: #12a175; }
 .nt.cena-auditoria { --nt-c1: #10b981; --nt-c2: #0f766e; }
 .nt.cena-seguranca { --nt-c1: #06b6d4; --nt-c2: #1e3a8a; }
-.nt.cena-final { --nt-c1: #2f5bff; --nt-c2: #ec4899; }
+.nt.cena-final { --nt-c1: #12a175; --nt-c2: #ec4899; }
 
 /* Luz de fundo: duas manchas grandes, só a cor anima. */
 .nt-luz {
@@ -152,13 +152,13 @@
 .nt-acao:hover { background: rgba(255, 255, 255, 0.18); }
 .nt-seguir {
   height: 48px; padding: 0 26px; border-radius: 999px; border: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;
-  font: inherit; font-weight: 800; font-size: 15px; background: #fff; color: #0b1640;
+  font: inherit; font-weight: 800; font-size: 15px; background: #fff; color: #0a211d;
   box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--nt-c1) 80%, transparent);
   transition: transform 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 .nt-seguir:hover { transform: translateY(-2px); }
 .nt-seguir:active { transform: scale(0.97); }
-.nt-seguir.is-final { padding: 0 32px; background: linear-gradient(135deg, #ffffff, #dfe7ff); animation: nt-chama 2.4s ease-in-out 1.2s infinite; }
+.nt-seguir.is-final { padding: 0 32px; background: linear-gradient(135deg, #ffffff, #e0ece7); animation: nt-chama 2.4s ease-in-out 1.2s infinite; }
 @keyframes nt-chama { 50% { transform: scale(1.04); } }
 
 /* ---------- Abertura ---------- */
@@ -234,9 +234,9 @@
 
 /* ---------- BPA ---------- */
 .nt-bpa { position: relative; width: 100%; height: 100%; display: grid; place-items: center; }
-.nt-arquivo { position: relative; width: min(560px, 88vw); border-radius: 20px; background: #fff; color: #0b1640; box-shadow: 0 40px 80px -36px rgba(0, 0, 0, 0.9); overflow: hidden; }
+.nt-arquivo { position: relative; width: min(560px, 88vw); border-radius: 20px; background: #fff; color: #0a211d; box-shadow: 0 40px 80px -36px rgba(0, 0, 0, 0.9); overflow: hidden; }
 .nt-arquivo header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; font-size: 13px; font-weight: 700; border-bottom: 1px solid #eef1f6; font-family: var(--fonte-codigo); }
-.nt-arquivo header svg { color: #2f5bff; }
+.nt-arquivo header svg { color: #12a175; }
 .nt-arquivo pre { margin: 0; padding: 14px 16px 18px; display: grid; gap: 6px; font-family: var(--fonte-codigo); font-size: clamp(10.5px, 1.1vw, 12.5px); color: #334155; white-space: pre; overflow: hidden; }
 .nt-arquivo pre span { animation: nt-linha 500ms cubic-bezier(0.16, 1, 0.3, 1) both; }
 @keyframes nt-linha { from { opacity: 0; transform: translate3d(-16px, 0, 0); } }
@@ -255,7 +255,7 @@
 .nt-agenda-linha:nth-child(3) { animation-delay: 240ms; }
 .nt-agenda-linha b { font-variant-numeric: tabular-nums; }
 .nt-agenda-linha small { color: rgba(255, 255, 255, 0.55); }
-.nt-agenda-linha.is-destaque { background: #fff; color: #0b1640; padding: 18px; box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.9); scale: 1.04; }
+.nt-agenda-linha.is-destaque { background: #fff; color: #0a211d; padding: 18px; box-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.9); scale: 1.04; }
 .nt-pago { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; padding: 9px 12px; border-radius: 12px; background: #efe9ff; color: #5b21b6; font-size: 13px; font-weight: 800; animation: nt-sobe 600ms 700ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
 .nt-pago em { font-style: normal; font-family: var(--fonte-codigo); font-weight: 600; color: #6d28d9; padding: 2px 8px; border-radius: 8px; background: #fff; }
 
@@ -278,7 +278,7 @@
 @keyframes nt-risca { to { transform: scaleX(1); } }
 .nt-senhas > svg { color: rgba(255, 255, 255, 0.45); }
 .nt-senhas .is-nova { display: flex; gap: 6px; padding: 14px 18px; border-radius: 16px; background: #fff; }
-.nt-senhas .is-nova i { width: 10px; height: 10px; border-radius: 50%; background: #0b1640; animation: nt-surge 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.nt-senhas .is-nova i { width: 10px; height: 10px; border-radius: 50%; background: #0a211d; animation: nt-surge 300ms cubic-bezier(0.34, 1.56, 0.64, 1) both; }
 .nt-senhas small { font-size: 12.5px; color: rgba(255, 255, 255, 0.6); }
 
 /* ---------- Final ---------- */
@@ -287,7 +287,7 @@
 .nt-resumo { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; max-width: 760px; }
 .nt-resumo li { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border-radius: 999px; background: rgba(255, 255, 255, 0.09); font-size: 13.5px; font-weight: 700; animation: nt-sobe 500ms cubic-bezier(0.16, 1, 0.3, 1) both; }
 .nt-confete { position: absolute; top: -20px; width: 8px; height: 14px; border-radius: 2px; animation: nt-cai 2.6s cubic-bezier(0.3, 0.6, 0.4, 1) both; }
-.nt-confete.c-0 { background: #60a5fa; }
+.nt-confete.c-0 { background: #7fe0bc; }
 .nt-confete.c-1 { background: #f472b6; }
 .nt-confete.c-2 { background: #34d399; }
 .nt-confete.c-3 { background: #fbbf24; }

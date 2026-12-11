@@ -797,7 +797,7 @@
 /* ---------- Receber: Pix com QR e troco ---------- */
 .pg-troco { display: flex; flex-direction: column; gap: 6px; }
 .pg-troco-valor { margin: 2px 0 0; font-size: 15px; }
-.pg-troco-valor strong { font-size: 20px; color: var(--acao, #1f56ff); }
+.pg-troco-valor strong { font-size: 20px; color: var(--acao, #0e8a67); }
 .pg-pix { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: start; margin-top: 6px; padding: 14px; border-radius: 14px; background: var(--fundo); }
 .pg-pix img { width: 220px; height: 220px; border-radius: 10px; background: #fff; }
 .pg-pix-lado { display: flex; flex-direction: column; gap: 8px; min-width: 0; font-size: 13px; color: var(--tinta-2); }

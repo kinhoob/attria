@@ -1796,7 +1796,7 @@
 .tv-liberar {
   position: fixed; inset: auto 50% 48px auto; transform: translateX(50%); z-index: 40;
   display: grid; justify-items: center; gap: 6px; padding: 22px 34px; border: 0; border-radius: 28px; cursor: pointer;
-  background: var(--tv-destaque, #2f6bff); color: var(--tv-destaque-texto, #fff); text-align: center;
+  background: var(--tv-destaque, #0f3d34); color: var(--tv-destaque-texto, #fff); text-align: center;
   box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.55); animation: tv-liberar-pulso 2s ease-in-out infinite;
 }
 .tv-liberar strong { font-size: 22px; letter-spacing: -0.01em; }
