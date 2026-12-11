@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Pulso — Tokens Oficiais do Design System (Admin Editorial + Landing Clinical)
+   Atria — Tokens Oficiais do Design System (Admin Editorial + Landing Clinical)
    Unica fonte de cores hex/rgba do projeto. Nao usar hex solto fora daqui.
    ========================================================================== */
 
@@ -12,47 +12,47 @@
 }
 
 :root {
-  --azul-fundo-2: #123ad1;
-  --azul-fundo-1: #1f56ff;
-  --pulso-suave: #ffe8eb;
-  --pulso: #ff4d63;
+  --azul-fundo-2: #0a211d;
+  --azul-fundo-1: #0f3d34;
+  --pulso-suave: #e2f5ec;
+  --pulso: #12a175;
   --fonte-codigo: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   /* Superficies claras — Canvas cinza-gelo + Cards brancos puros + Sidebar escura fixa */
-  --fundo: #edf0f5;
-  --sidebar-bg: #ffffff;
-  --sidebar-surface: #f1f4f9;
-  --sidebar-ink: #0d1424;
-  --sidebar-muted: #69728a;
-  --sidebar-line: rgba(13, 20, 36, 0.07);
+  --fundo: #f4f2ec;
+  --sidebar-bg: #0d2b26;
+  --sidebar-surface: #14372f;
+  --sidebar-ink: #f0f4ee;
+  --sidebar-muted: #8ca69b;
+  --sidebar-line: rgba(255, 255, 255, 0.08);
   --superficie: #ffffff;
-  --superficie-escura: #1749f0;
-  --superficie-escura-2: #2f5dff;
-  --rebaixo: #f3f5f9;
-  --hover: #eef2f8;
+  --superficie-escura: #0e8a67;
+  --superficie-escura-2: #0b7557;
+  --rebaixo: #f0ede5;
+  --hover: #eeeae0;
   --backdrop: rgba(10, 16, 32, 0.46);
 
   /* Tintas com contraste AA/AAA */
-  --tinta-1: #0d1424;
-  --tinta-2: #4c566b;
-  --tinta-3: #7f889c;
+  --tinta-1: #14201b;
+  --tinta-2: #4a5a53;
+  --tinta-3: #82928a;
 
   /* Divisores e bordas sutis (contraste vem das superficies, nao de linhas grossas) */
-  --linha: rgba(13, 20, 36, 0.07);
-  --linha-forte: rgba(13, 20, 36, 0.14);
+  --linha: rgba(20, 32, 27, 0.08);
+  --linha-forte: rgba(20, 32, 27, 0.16);
   --scroll-thumb: rgba(125, 133, 148, 0.28);
   --scroll-thumb-hover: rgba(125, 133, 148, 0.5);
 
   /* Acao primaria — Carvao + Assinatura Verde-Lima (#d8f852) */
-  --acao: #1f56ff;
-  --acao-hover: #1446e6;
-  --acao-suave: #e9efff;
+  --acao: #0e8a67;
+  --acao-hover: #0b7557;
+  --acao-suave: #e2f3ea;
   --acao-texto: #ffffff;
-  --lima: #d8e3ff;
-  --lima-hover: #c6d6ff;
-  --lima-tinta: #123fd6;
-  --coral: #ff5a6a;
-  --coral-suave: #fff0f1;
-  --coral-tinta: #c42339;
+  --lima: #ddf3e5;
+  --lima-hover: #c9ebd8;
+  --lima-tinta: #0b5b45;
+  --coral: #e4572e;
+  --coral-suave: #fdf0ea;
+  --coral-tinta: #b23a1a;
 
   /* Estados semanticos */
   --ok: #0f8a55;
@@ -64,15 +64,15 @@
   --erro: #e02d44;
   --erro-suave: #fff0f2;
   --erro-borda: #ffc9d1;
-  --info: #1f56ff;
-  --info-suave: #ecf1ff;
-  --info-borda: #c7d6ff;
+  --info: #2b7fb8;
+  --info-suave: #e8f2f8;
+  --info-borda: #c2dcec;
 
   /* Acentos editoriais suaves */
   --pastel-menta: #ddf6e9;
   --pastel-menta-ink: #0c6a42;
-  --pastel-azul: #e3ebff;
-  --pastel-azul-ink: #1a46d6;
+  --pastel-azul: #e0f2ec;
+  --pastel-azul-ink: #0b5b45;
   --pastel-coral: #ffe9eb;
   --pastel-coral-ink: #b8213a;
   --pastel-sol: #fff4d6;
@@ -81,10 +81,10 @@
   --pastel-mineral-ink: #3a4357;
 
   /* Foco acessivel */
-  --foco: #1f56ff;
+  --foco: #12a175;
 
   /* Tipografia */
-  --fonte-titulo: "Manrope Variable", "Manrope", system-ui, -apple-system, sans-serif;
+  --fonte-titulo: "Fraunces Variable", "Fraunces", Georgia, serif;
   --fonte-texto: "Manrope Variable", "Manrope", system-ui, -apple-system, sans-serif;
   --fonte-mono: "Manrope Variable", "Manrope", system-ui, sans-serif;
 
@@ -135,13 +135,13 @@
   /* ========================================================================
      Tokens da Landing Page Clinical (Paleta Padrao: Azul Clinico)
      ======================================================================== */
-  --cl-cor: #1a5cff;
-  --cl-escura: #0b2a7a;
-  --cl-suave: #eef3ff;
-  --cl-tinta: #0d1630;
+  --cl-cor: #0e8a67;
+  --cl-escura: #08231d;
+  --cl-suave: #ebf5f0;
+  --cl-tinta: #10201b;
   --cl-tinta-2: rgba(13, 22, 48, 0.72);
   --cl-tinta-3: rgba(13, 22, 48, 0.56);
-  --cl-brilho: #9cc0ff;
+  --cl-brilho: #7fe0bc;
   --cl-borda: rgba(13, 22, 48, 0.11);
   --cl-branco: #ffffff;
   --cl-estrela: #f5a524;
@@ -172,46 +172,46 @@
   --tv-linha: #252c3a;
   --tv-tinta: #f8fafc;
   --tv-tinta-2: #a5b0c4;
-  --tv-destaque: #d8f852;
+  --tv-destaque: #7fe0bc;
   --tv-destaque-texto: #0d1016;
 }
 
 /* Dark Mode do Painel Admin — Carvao Grafite + Verde-Lima */
 [data-theme="dark"] {
-  --pulso-suave: #3a1a20;
-  --pulso: #ff6b7e;
-  --fundo: #0a0d14;
-  --sidebar-bg: #11151f;
-  --sidebar-surface: #1a2030;
-  --sidebar-ink: #eef1f7;
-  --sidebar-muted: #8890a3;
+  --pulso-suave: #123b31;
+  --pulso: #34d399;
+  --fundo: #0b1210;
+  --sidebar-bg: #0c1714;
+  --sidebar-surface: #152420;
+  --sidebar-ink: #eaf3ed;
+  --sidebar-muted: #7e968b;
   --sidebar-line: rgba(255, 255, 255, 0.07);
-  --superficie: #11151f;
-  --superficie-escura: #1a46e0;
-  --superficie-escura-2: #2a58f5;
-  --rebaixo: #181e2b;
-  --hover: #1d2433;
+  --superficie: #101c18;
+  --superficie-escura: #0e8a67;
+  --superficie-escura-2: #12a175;
+  --rebaixo: #14231e;
+  --hover: #1a2b25;
   --backdrop: rgba(3, 5, 10, 0.7);
 
-  --tinta-1: #eef1f7;
-  --tinta-2: #a2abbd;
-  --tinta-3: #717a8e;
+  --tinta-1: #edf4ef;
+  --tinta-2: #9db4a8;
+  --tinta-3: #6b7f74;
 
   --linha: rgba(255, 255, 255, 0.08);
   --linha-forte: rgba(255, 255, 255, 0.16);
   --scroll-thumb: rgba(164, 172, 185, 0.24);
   --scroll-thumb-hover: rgba(164, 172, 185, 0.45);
 
-  --acao: #4c7bff;
-  --acao-hover: #6a91ff;
-  --acao-suave: #172346;
+  --acao: #2fbf92;
+  --acao-hover: #55d4aa;
+  --acao-suave: #0f2e25;
   --acao-texto: #ffffff;
-  --lima: #9db8ff;
-  --lima-hover: #b6caff;
-  --lima-tinta: #0a1330;
-  --coral: #ff7383;
-  --coral-suave: #35181d;
-  --coral-tinta: #ffb3bd;
+  --lima: #b9ebd4;
+  --lima-hover: #d2f5e4;
+  --lima-tinta: #06231b;
+  --coral: #f08167;
+  --coral-suave: #3a211b;
+  --coral-tinta: #ffc9b8;
 
   --ok: #4ade80;
   --ok-suave: #142a1f;
@@ -222,14 +222,14 @@
   --erro: #f87171;
   --erro-suave: #331919;
   --erro-borda: #592525;
-  --info: #7c9dff;
-  --info-suave: #172346;
-  --info-borda: #26386b;
+  --info: #6fc3df;
+  --info-suave: #12262b;
+  --info-borda: #1e454f;
 
   --pastel-menta: #163325;
   --pastel-menta-ink: #86efac;
-  --pastel-azul: #18264d;
-  --pastel-azul-ink: #b9ccff;
+  --pastel-azul: #123b31;
+  --pastel-azul-ink: #a7e9ce;
   --pastel-coral: #3a1a20;
   --pastel-coral-ink: #ffc2ca;
   --pastel-sol: #36290f;
@@ -237,7 +237,7 @@
   --pastel-mineral: #1d2433;
   --pastel-mineral-ink: #cfd5e1;
 
-  --foco: #7c9dff;
+  --foco: #55d4aa;
 
   --sombra-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
   --sombra-card: 0 6px 22px -6px rgba(0, 0, 0, 0.4);

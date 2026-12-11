@@ -48,12 +48,12 @@ export async function deliverWebhook(db, webhook, event, payload, { timeoutMs = 
 
   const headers = {
     "Content-Type": "application/json; charset=utf-8",
-    "User-Agent": "Pulso-Webhooks/1.0",
-    "X-Pulso-Event": event,
-    "X-Pulso-Timestamp": timestamp,
+    "User-Agent": "Atria-Webhooks/1.0",
+    "X-Atria-Event": event,
+    "X-Atria-Timestamp": timestamp,
   };
   if (signature) {
-    headers["X-Pulso-Signature"] = `sha256=${signature}`;
+    headers["X-Atria-Signature"] = `sha256=${signature}`;
   }
 
   let statusCode = null;

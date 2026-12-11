@@ -133,7 +133,7 @@ export const AdminRadar: React.FC<{
     window.setTimeout(() => setNotice((n) => (n?.text === text ? null : n)), 6000);
   };
 
-  // Manda pela conversa do Pulso: fica registrada, a resposta do paciente cai em Conversas e o contato entra no histórico.
+  // Manda pela conversa da Atria: fica registrada, a resposta do paciente cai em Conversas e o contato entra no histórico.
   const handleSend = async (item: RecoveryItem) => {
     const text = (scripts[item.id] ?? item.scriptText ?? item.script ?? "").trim();
     if (!text) return flash("err", "Escreva a mensagem antes de enviar.");

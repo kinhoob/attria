@@ -164,7 +164,7 @@ function normalizeRace(value) {
   return { BRANCA: "01", PRETA: "02", PARDA: "03" }[upperNoAccent(text)] ?? null;
 }
 
-/** Telefone do Pulso vem do WhatsApp (55 + DDD + número): o BPA quer só DDD + número. */
+/** Telefone da Atria vem do WhatsApp (55 + DDD + número): o BPA quer só DDD + número. */
 function normalizePhone(value) {
   const text = String(value ?? "").trim();
   if (!text) return null;
@@ -219,7 +219,7 @@ const CAMPO = {
   endereco: ["Endereço do paciente", "paciente"],
 };
 
-/** Campo do arquivo (prd-...) -> campo do Pulso, para traduzir erro do gerador. */
+/** Campo do arquivo (prd-...) -> campo da Atria, para traduzir erro do gerador. */
 const PRD_CAMPO = {
   "prd-cnes": ["CNES da clínica", "clinica"],
   prd_cnsmed: ["CNS do profissional", "profissional"],

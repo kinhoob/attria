@@ -48,7 +48,7 @@ const Cancela: React.FC<{ x: boolean; site: boolean }> = ({ x, site }) => {
 };
 
 /**
- * Pedágio: o Pulso é de graça. Dois cliques (seguir no X e entrar no site)
+ * Pedágio: a Atria é de graça. Dois cliques (seguir no X e entrar no site)
  * abrem a cancela; se ajudou a clínica, um cafezinho.
  */
 export const AdminPedagio: React.FC = () => {
@@ -81,7 +81,7 @@ export const AdminPedagio: React.FC = () => {
             </>
           ) : (
             <>
-              O Pulso é de graça.
+              A Atria é de graça.
               <br />
               <em>O pedágio são dois cliques.</em>
             </>

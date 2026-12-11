@@ -1,6 +1,6 @@
 import { readVerComo } from "./ver-como";
 /* ==========================================================================
-   Pulso — Cliente HTTP Tipado (Publico, Auth, Admin, Growth e DATASUS/SUS)
+   Atria — Cliente HTTP Tipado (Publico, Auth, Admin, Growth e DATASUS/SUS)
    ========================================================================== */
 
 export class ApiError extends Error {
@@ -1785,7 +1785,7 @@ export const api = {
       request<WaTeam>(`/api/admin/whatsapp/departments/${encodeURIComponent(id)}`, { method: "PUT", body }),
     deleteDepartment: (id: string) =>
       request<WaTeam>(`/api/admin/whatsapp/departments/${encodeURIComponent(id)}`, { method: "DELETE" }),
-    /** Radar de Recuperação: manda pela conversa do Pulso e anota o contato. 502 = ficou na conversa sem sair. */
+    /** Radar de Recuperação: manda pela conversa da Atria e anota o contato. 502 = ficou na conversa sem sair. */
     recoverySend: (body: {
       patientId: string;
       queueType: string;

@@ -71,7 +71,7 @@ export const NOVIDADES: Novidade[] = [
     arte: "abertura",
     para: TODOS,
     kicker: `Novidades · ${NOVIDADES_TITULO}`,
-    titulo: "O Pulso ficou especialista",
+    titulo: "A Atria ficou especialista",
     texto: "Coração e arcada em 3D, BPA por prefeitura e auditoria do SUS. Leva um minuto para ver tudo.",
   },
   {

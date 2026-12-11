@@ -4,7 +4,7 @@
  * O contrato é o do módulo Contratos (convênio do tipo prefeitura: CNPJ,
  * serviços com preço, teto, vigência). Aqui ficam só os dados que o BPA pede a
  * mais: órgão de destino do arquivo (nome, M/E) e o MAPEAMENTO dos campos do
- * BPA-I, no mesmo espírito do bpa_automatico (regra por campo: vem do Pulso,
+ * BPA-I, no mesmo espírito do bpa_automatico (regra por campo: vem da Atria,
  * valor fixo ou vazio). No bpa_automatico a fonte era a planilha; aqui a fonte é
  * o próprio sistema, então o mapeamento já nasce pronto e o dono só mexe se a
  * prefeitura pedir algo diferente.
@@ -15,7 +15,7 @@
 
 /**
  * Campos do BPA-I que a prefeitura pode mapear (os do cabeçalho do profissional
- * e a folha/sequência são do sistema). `pulso` diz de onde o Pulso tira o valor.
+ * e a folha/sequência são do sistema). `pulso` diz de onde a Atria tira o valor.
  * `fixo` = aceita valor fixo; `vazio` = pode ficar em branco.
  */
 export const CAMPOS_MAPEAVEIS = [
@@ -27,10 +27,10 @@ export const CAMPOS_MAPEAVEIS = [
   { key: "nacionalidade", label: "Nacionalidade", bloco: "Paciente", pulso: "Ficha do paciente → nacionalidade", fixo: true, vazio: true, max: 3, num: true },
   { key: "raca_cor", label: "Raça/cor", bloco: "Paciente", pulso: "Ficha do paciente → raça/cor", fixo: true, vazio: true, max: 2, num: true },
   { key: "etnia", label: "Etnia", bloco: "Paciente", pulso: "Ficha do paciente (só indígena)", fixo: true, vazio: true, max: 4, num: true },
-  { key: "situacao_rua", label: "Situação de rua", bloco: "Paciente", pulso: "Não há campo no Pulso", fixo: true, vazio: true, max: 1, opcoes: ["S", "N"] },
+  { key: "situacao_rua", label: "Situação de rua", bloco: "Paciente", pulso: "Não há campo na Atria", fixo: true, vazio: true, max: 1, opcoes: ["S", "N"] },
   { key: "cep", label: "CEP", bloco: "Endereço", pulso: "Ficha do paciente → endereço", fixo: false, vazio: true },
   { key: "municipio_residencia", label: "Município (IBGE)", bloco: "Endereço", pulso: "Ficha do paciente → cidade (IBGE)", fixo: true, vazio: true, max: 7, num: true },
-  { key: "codigo_logradouro", label: "Tipo de logradouro", bloco: "Endereço", pulso: "Não há campo no Pulso", fixo: true, vazio: true, max: 3, num: true },
+  { key: "codigo_logradouro", label: "Tipo de logradouro", bloco: "Endereço", pulso: "Não há campo na Atria", fixo: true, vazio: true, max: 3, num: true },
   { key: "endereco", label: "Logradouro", bloco: "Endereço", pulso: "Ficha do paciente → rua", fixo: false, vazio: true },
   { key: "numero", label: "Número", bloco: "Endereço", pulso: "Ficha do paciente → número", fixo: false, vazio: true },
   { key: "complemento", label: "Complemento", bloco: "Endereço", pulso: "Ficha do paciente → complemento", fixo: false, vazio: true },
@@ -49,7 +49,7 @@ export const CAMPOS_MAPEAVEIS = [
 ];
 const CAMPO = new Map(CAMPOS_MAPEAVEIS.map((c) => [c.key, c]));
 
-/** Mapeamento que já vem pronto: tudo do Pulso, com padrão onde o BPA costuma exigir. */
+/** Mapeamento que já vem pronto: tudo da Atria, com padrão onde o BPA costuma exigir. */
 export function mapeamentoPadrao() {
   const m = {};
   for (const c of CAMPOS_MAPEAVEIS) m[c.key] = { origem: "pulso", valor: "" };
@@ -211,7 +211,7 @@ export function contratoPadraoDoPaciente(db, clinicId, patientId, day) {
 }
 
 /**
- * Aplica o mapeamento da prefeitura nos valores que o Pulso montou.
+ * Aplica o mapeamento da prefeitura nos valores que a Atria montou.
  * Devolve os campos que ficaram por conta do mapeamento (as pendências deles saem).
  */
 export function aplicarMapeamento(values, mapeamento) {

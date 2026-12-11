@@ -3,14 +3,14 @@ import { makeId, AUDIT_GENESIS_HASH, computeAuditEntryHash } from "./db.mjs";
 export { AUDIT_GENESIS_HASH, computeAuditEntryHash };
 
 /**
- * Camada de seguranca do Pulso.
+ * Camada de seguranca da Atria.
  *
  * Variaveis de ambiente:
  *  - NODE_ENV=production      liga o modo producao (demo desligado, CORS fechado, codigo de instalacao).
  *  - PULSO_DEMO=1|0           liga/desliga a demonstracao. Padrao: DESLIGADA. Liga com PULSO_DEMO=1 ou `npm run demo`.
  *  - PULSO_DEMO_PASSWORD=...  senha da conta demo (senao uma aleatoria e impressa no log quando a demo liga).
  *  - PULSO_TRUST_PROXY=...    valor do "trust proxy" do Express (ex.: 1, "loopback", "10.0.0.0/8").
- *                             So configure se o Pulso estiver atras de um proxy reverso (Traefik, Nginx).
+ *                             So configure se a Atria estiver atras de um proxy reverso (Traefik, Nginx).
  *  - PULSO_SETUP_TOKEN=...    codigo de instalacao fixo (senao um aleatorio e impresso no log).
  *  - PULSO_CORS_ORIGIN=a,b    origens extras autorizadas a chamar a API com cookie.
  *  - PULSO_SESSION_IDLE_HOURS / PULSO_SESSION_MAX_DAYS   expiracao da sessao.
@@ -380,7 +380,7 @@ export function origemDoPainel(req) {
   return /^[a-z0-9.-]+(:\d{1,5})?$/i.test(host) ? `${req.protocol}://${host}` : `http://127.0.0.1:${process.env.PORT || 4320}`;
 }
 
-/** Chamado quando alguém da equipe entra: guarda o endereço por onde a clínica usa o Pulso. */
+/** Chamado quando alguém da equipe entra: guarda o endereço por onde a clínica usa a Atria. */
 export function lembrarOrigem(db, req) {
   if (normalizarOrigem(process.env.PULSO_PUBLIC_URL)) return;
   const origem = normalizarOrigem(origemDoPainel(req));

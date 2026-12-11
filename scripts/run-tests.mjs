@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Pulso â€” Suite Completa de Testes Automatizados (M19)
+ * Atria â€” Suite Completa de Testes Automatizados (M19)
  * Testa: Pix EMVCo/CRC16, ICS RFC 5545, DATASUS DBF/Diff/Anti-Glosa/Simulador,
  * Auth, Prevencao de Double-Booking (409), Fluxo E2E completo (Booking -> Confirm ->
  * Triagem -> Proposta -> Pix -> Metricas do Raio-X), Isolamento Multi-Clinica e API v1.
@@ -2444,7 +2444,7 @@ try {
     }
   });
 
-  await test("Recuperação: manda pelo WhatsApp do Pulso, fica na conversa e no histórico; recuperado e dispensado gravam certo", async () => {
+  await test("Recuperação: manda pelo WhatsApp da Atria, fica na conversa e no histórico; recuperado e dispensado gravam certo", async () => {
     const H = { "Content-Type": "application/json", Cookie: ownerCookie };
     const http = await import("node:http");
     const gwSent = [];
@@ -3594,7 +3594,7 @@ try {
     assert.ok(!viewPart.json.rows.some((r) => r.patientName === "Paciente Particular BPA"));
     assert.ok(viewPart.json.semPrefeitura >= 1, "mostra quantos ficaram sem prefeitura");
 
-    // 5. FHIR/RNDS saiu do Pulso: a rota não existe mais.
+    // 5. FHIR/RNDS saiu da Atria: a rota não existe mais.
     assert.equal((await httpJson(`/api/admin/sus/export/fhir/${patId}`, { headers: G })).status, 404);
 
     // 6. Auditoria das exportações
@@ -3915,7 +3915,7 @@ try {
     const setup = await httpJson("/api/auth/2fa/setup", { method: "POST", headers: UH, body: "{}" });
     assert.equal(setup.status, 200, JSON.stringify(setup.json));
     assert.ok(setup.json.secret && setup.json.secret.length >= 16);
-    assert.ok(setup.json.otpauthUrl.startsWith("otpauth://totp/Pulso:"));
+    assert.ok(setup.json.otpauthUrl.startsWith("otpauth://totp/Atria:"));
     const dbUser = db.prepare("SELECT totp_secret_enc, totp_enabled FROM users WHERE email = ?").get(mfaEmail);
     assert.ok(dbUser.totp_secret_enc.startsWith("enc1:"), "segredo TOTP deve ser criptografado no banco");
     assert.notEqual(dbUser.totp_secret_enc, setup.json.secret);
@@ -4249,7 +4249,7 @@ try {
       };
     }
 
-    const localA1 = makeSelfSignedX509({ subjectCn: "Dra. Teste Pulso:12345678900", issuerCn: "AC Teste Local" });
+    const localA1 = makeSelfSignedX509({ subjectCn: "Dra. Teste Atria:12345678900", issuerCn: "AC Teste Local" });
     const otherKey = makeSelfSignedX509({ subjectCn: "Outro", issuerCn: "AC Teste Local" }).keyPem;
 
     // 1. Rejeita par certificado/chave incompatível

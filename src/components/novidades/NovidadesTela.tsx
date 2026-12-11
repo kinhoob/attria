@@ -311,7 +311,7 @@ export const NovidadesTela: React.FC<{
   }, []);
 
   if (!p) return null;
-  const titulo = p.arte === "abertura" && primeiroNome ? `${primeiroNome}, o Pulso ficou especialista` : p.titulo;
+  const titulo = p.arte === "abertura" && primeiroNome ? `${primeiroNome}, a Atria ficou especialista` : p.titulo;
   const vistos = passos.filter((x) => x.arte !== "abertura" && x.arte !== "final").map((x) => ({ arte: x.arte, titulo: x.titulo }));
 
   let arte: React.ReactNode = null;
@@ -377,7 +377,7 @@ export const NovidadesTela: React.FC<{
 
       <header className="nt-topo">
         <span className="nt-marca">
-          <PulsoLogo size={20} /> <b>Pulso</b> <em>Novidades · {NOVIDADES_TITULO}</em>
+          <PulsoLogo size={20} /> <b>Atria</b> <em>Novidades · {NOVIDADES_TITULO}</em>
         </span>
         <ol className="nt-progresso" aria-label={`Novidade ${i + 1} de ${passos.length}`}>
           {passos.map((x, n) => (
