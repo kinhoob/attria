@@ -1,5 +1,5 @@
 // Porteiro das requisições que o servidor faz para endereços configurados pelas clínicas
-// (gateways de WhatsApp): impede que alguém use a Atria para alcançar a rede interna (SSRF):
+// (gateways de WhatsApp): impede que alguém use a Attria para alcançar a rede interna (SSRF):
 // o próprio computador, roteador, outros serviços da VPS e os metadados da nuvem (169.254.169.254).
 //
 // Como protege:

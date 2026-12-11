@@ -425,7 +425,7 @@ function recoveryError(status, payload) {
 
 /**
  * Registra uma ação do Radar de Recuperação (contatado, recuperado, dispensado).
- * Usado pela tela do Radar e pelo envio pelo WhatsApp da Atria. Lança erro com status em dado inválido.
+ * Usado pela tela do Radar e pelo envio pelo WhatsApp da Attria. Lança erro com status em dado inválido.
  */
 export function recordRecoveryAction(db, clinic, body = {}) {
     const queueType = String(body.queueType || "").trim();
@@ -2881,7 +2881,7 @@ export function createGrowthAdminRouter(db) {
       clinicId: clinic.id,
       clinicSlug: clinic.slug,
       clinicName: clinic.name,
-      message: "Teste real assinado HMAC-SHA256 disparado pela Atria.",
+      message: "Teste real assinado HMAC-SHA256 disparado pela Attria.",
       triggeredBy: req.user?.email || "admin",
     };
 

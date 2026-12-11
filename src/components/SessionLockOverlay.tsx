@@ -58,7 +58,7 @@ export const SessionLockOverlay: React.FC<SessionLockOverlayProps> = ({
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
           <span className="pulso-brand-mark" style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
             <PulsoLogo size={22} />
-            <strong>Atria</strong>
+            <strong>Attria</strong>
           </span>
           <span
             style={{

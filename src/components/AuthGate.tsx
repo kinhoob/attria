@@ -152,13 +152,13 @@ export const AuthGate: React.FC<AuthGateProps> = ({
   return (
     <div className="auth-stage">
       <div className="auth-shell">
-        <aside className="auth-rail" aria-label="Resumo da Atria">
+        <aside className="auth-rail" aria-label="Resumo da Attria">
           <div className="auth-rail-top">
             <div className="auth-rail-brand">
               <span className="auth-rail-mark">
                 <PulsoLogo size={22} />
               </span>
-              <span>Atria</span>
+              <span>Attria</span>
             </div>
 
             <h1 className="auth-rail-title">
@@ -370,7 +370,7 @@ export const AuthGate: React.FC<AuthGateProps> = ({
                     ? "Criando conta..."
                     : "Entrando..."
                   : needsSetup
-                    ? "Criar conta e abrir a Atria"
+                    ? "Criar conta e abrir a Attria"
                     : "Entrar com e-mail e senha"}
               </span>
               <ArrowRight size={18} strokeWidth={2} />
@@ -378,7 +378,7 @@ export const AuthGate: React.FC<AuthGateProps> = ({
           </form>
 
           <p className="auth-legal">
-            Ao usar a Atria você concorda com os{" "}
+            Ao usar a Attria você concorda com os{" "}
             <a href="/termos-de-uso.html" target="_blank" rel="noopener noreferrer">termos de uso</a> e o{" "}
             <a href="/privacidade.html" target="_blank" rel="noopener noreferrer">aviso de privacidade</a>.
           </p>

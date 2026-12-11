@@ -219,7 +219,7 @@ export const AiAssistantPanel: React.FC<{ clinicId?: string; onNotice: (tone: "o
               <li>Não diagnostica, não interpreta exame, não indica nem doseia remédio.</li>
               <li>Sinal de emergência: manda ligar 192 (SAMU) e chama a equipe.</li>
               <li>Não marca, cancela nem confirma consulta sozinha: manda o link de agendamento ou chama a equipe.</li>
-              <li>Só usa preços, serviços e horários cadastrados na Atria. Prontuário não vai para a IA.</li>
+              <li>Só usa preços, serviços e horários cadastrados na Attria. Prontuário não vai para a IA.</li>
               <li>Quando um atendente responde, a IA para naquela conversa por {settings.humanPauseHours}h.</li>
             </ul>
           </div>

@@ -504,7 +504,7 @@ export const AdminFinance: React.FC<{
           <div className="print-a4-sheet">
             <div className="print-a4-header">
               <div className="print-a4-clinic">
-                <strong>{context?.clinic?.name || "Clínica Atria"}</strong>
+                <strong>{context?.clinic?.name || "Clínica Attria"}</strong>
                 <div>{context?.clinic?.address}</div>
               </div>
               <div className="print-a4-meta">

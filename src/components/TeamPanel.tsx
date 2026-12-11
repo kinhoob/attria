@@ -172,7 +172,7 @@ export const TeamPanel: React.FC<{ clinicId?: string; onNotice: (tone: "ok" | "e
                 <Plus size={16} /> Adicionar
               </button>
             </div>
-            <span className="field-hint">Se o e-mail já tem login na Atria, a pessoa só ganha acesso a esta clínica.</span>
+            <span className="field-hint">Se o e-mail já tem login na Attria, a pessoa só ganha acesso a esta clínica.</span>
           </form>
         )}
       </div>

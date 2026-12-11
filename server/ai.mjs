@@ -350,7 +350,7 @@ export function createAiService(db, wa, { log = console, fetchImpl = (...args) =
     return next;
   }
 
-  /** Guarda o endereco publico da Atria (para a IA mandar o link de agendamento). */
+  /** Guarda o endereco publico da Attria (para a IA mandar o link de agendamento). */
   function rememberPublicBaseUrl(clinicId, origin) {
     const s = getSettings(clinicId);
     if (origin && s.publicBaseUrl !== origin) saveSettings(clinicId, { publicBaseUrl: origin });
@@ -848,7 +848,7 @@ ${settings.instructions ? `\nINSTRUÇÕES DA CLÍNICA:\n${settings.instructions}
     }
   }
 
-  /** Atendente respondeu (pela Atria ou pelo celular): a IA sai de cena por um tempo. */
+  /** Atendente respondeu (pela Attria ou pelo celular): a IA sai de cena por um tempo. */
   function onHumanReply({ clinicId, contactId }) {
     turns.set(contactId, (turns.get(contactId) || 0) + 1);
     pause(clinicId, contactId);

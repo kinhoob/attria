@@ -10,7 +10,7 @@ export function escapeHtml(str: string): string {
 
 /**
  * Abre o documento numa janela nova e chama a impressão (onde dá para salvar em PDF).
- * O script de impressão roda daqui: a política de segurança da Atria não deixa script embutido na janela.
+ * O script de impressão roda daqui: a política de segurança da Attria não deixa script embutido na janela.
  */
 export function openHtmlPrintWindow(html: string): boolean {
   const win = window.open("", "_blank", "width=960,height=1080");

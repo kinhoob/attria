@@ -450,7 +450,7 @@ export function createAtendimentoService(db, wa, { ai = null } = {}) {
     }
   }
 
-  /** Atendente respondeu pela Atria: se estava na fila, a conversa fica com ele. */
+  /** Atendente respondeu pela Attria: se estava na fila, a conversa fica com ele. */
   function onHumanReply({ clinicId, contactId, userId }) {
     const c = db.prepare("SELECT * FROM wa_contacts WHERE id = ?").get(contactId);
     if (!c) return;

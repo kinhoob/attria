@@ -162,7 +162,7 @@ export function buildExecutiveReportHtml(spec: ExecutiveReportSpec): string {
     <div class="cover-meta">
       <div><span>PERÍODO DE REFERÊNCIA</span><strong>${escapeHtml(spec.periodLabel)}</strong></div>
       <div><span>EMITIDO EM</span><strong>${dateStr} às ${timeStr}</strong></div>
-      <div><span>ORIGEM DOS DADOS</span><strong>Agenda e Financeiro da Atria</strong></div>
+      <div><span>ORIGEM DOS DADOS</span><strong>Agenda e Financeiro da Attria</strong></div>
       <div><span>SEÇÕES</span><strong>${spec.sections.length} cadernos analíticos</strong></div>
     </div>
     <div class="page-footer">

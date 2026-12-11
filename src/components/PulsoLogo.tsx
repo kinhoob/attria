@@ -5,17 +5,17 @@ interface PulsoLogoProps {
 }
 
 /**
- * Marca da Atria: squircle verde-pinheiro com o traço de batimento em menta.
- * (Substitui o mascote "Pulsinho" da Atria original como marca principal.)
+ * Marca da Attria: squircle verde-pinheiro com o traço de batimento em menta.
+ * (Substitui o mascote "Pulsinho" da Attria original como marca principal.)
  */
 export const PulsoLogo: React.FC<PulsoLogoProps> = ({ size = 22 }) => (
   <svg
-    className="atria-mark"
+    className="attria-mark"
     width={size}
     height={size}
     viewBox="0 0 64 64"
     role="img"
-    aria-label="Atria"
+    aria-label="Attria"
   >
     <rect width="64" height="64" rx="18" fill="#0d2b26" />
     <path

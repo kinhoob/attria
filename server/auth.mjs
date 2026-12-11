@@ -611,7 +611,7 @@ export function createRequireApiKey(db, requiredScope = "read") {
  */
 /**
  * Equipe de demonstração: uma pessoa de cada acesso na clínica demo, para ver o
- * Atria como a recepção, a enfermagem e o médico veem. Não têm senha conhecida
+ * Attria como a recepção, a enfermagem e o médico veem. Não têm senha conhecida
  * (senha aleatória): só entram pelo botão da demo, e só com o modo demo ligado.
  */
 export const DEMO_TEAM = {
@@ -1066,8 +1066,8 @@ export function createAuthRouter(db, { rateLimiter = createRateLimiter() } = {})
     audit(db, req, "auth.totp_setup_started", { userId: row.id, status: 200 });
     return res.json({
       secret,
-      otpauthUrl: buildOtpAuthUri({ secret, accountName: row.email, issuer: "Atria" }),
-      issuer: "Atria",
+      otpauthUrl: buildOtpAuthUri({ secret, accountName: row.email, issuer: "Attria" }),
+      issuer: "Attria",
       accountName: row.email,
     });
   });

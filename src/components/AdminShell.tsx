@@ -473,12 +473,12 @@ export const AdminShell: React.FC<AdminShellProps> = ({
                 navigate(adminPathFor("dashboard"));
                 setMobileOpen(false);
               }}
-              title="Atria — Raio-X do Dia"
+              title="Attria — Raio-X do Dia"
             >
               <span className="fx-brand-mark" aria-hidden="true">
                 <PulsoLogo size={18} />
               </span>
-              {!mini && <span className="fx-brand-name">Atria</span>}
+              {!mini && <span className="fx-brand-name">Attria</span>}
             </button>
             <button
               type="button"

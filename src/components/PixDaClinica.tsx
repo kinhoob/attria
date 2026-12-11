@@ -13,7 +13,7 @@ const TIPOS: Array<[string, string]> = [
 
 /**
  * Pix da clínica: onde fica a chave e como o Pix funciona de verdade.
- * A chave é a da conta da clínica; a Atria só monta o código no padrão do Banco Central.
+ * A chave é a da conta da clínica; a Attria só monta o código no padrão do Banco Central.
  */
 export const PixDaClinica: React.FC<{ onSalvo?: () => void }> = ({ onSalvo }) => {
   const [f, setF] = useState<{ pixKey: string; pixKeyType: string; pixMerchantName: string; pixMerchantCity: string } | null>(null);
@@ -156,7 +156,7 @@ export const PixDaClinica: React.FC<{ onSalvo?: () => void }> = ({ onSalvo }) =>
             <QrCode size={16} />
           </span>
           <div>
-            <strong>A Atria monta o código</strong>
+            <strong>A Attria monta o código</strong>
             <p>Com a sua chave, o valor e um número de identificação, no padrão do Banco Central. Sai o QR e o copia e cola.</p>
           </div>
         </li>
@@ -175,7 +175,7 @@ export const PixDaClinica: React.FC<{ onSalvo?: () => void }> = ({ onSalvo }) =>
           </span>
           <div>
             <strong>O dinheiro cai direto na conta da clínica</strong>
-            <p>Sem passar pela Atria e sem taxa nossa.</p>
+            <p>Sem passar pela Attria e sem taxa nossa.</p>
           </div>
         </li>
         <li>
@@ -184,7 +184,7 @@ export const PixDaClinica: React.FC<{ onSalvo?: () => void }> = ({ onSalvo }) =>
           </span>
           <div>
             <strong>Quem confere clica em "Recebi"</strong>
-            <p>Este Pix não avisa a Atria sozinho: confira no app do banco e dê baixa aqui. Baixa automática precisa de Pix cobrança pela API de um banco.</p>
+            <p>Este Pix não avisa a Attria sozinho: confira no app do banco e dê baixa aqui. Baixa automática precisa de Pix cobrança pela API de um banco.</p>
           </div>
         </li>
       </ol>

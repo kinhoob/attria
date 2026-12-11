@@ -248,7 +248,7 @@ export const AdminBpa: React.FC<{ context: AdminContextResponse }> = ({ context 
             <div className="bpa-callout is-warn">
               <strong>Base SUS não sincronizada: a auditoria está desligada</strong>
               <span>
-                Sem a tabela SIGTAP a Atria não confere CBO, sexo, idade, quantidade nem se o procedimento existe na competência. O arquivo sai, mas pode voltar glosado. Sincronize em Radar SUS.
+                Sem a tabela SIGTAP a Attria não confere CBO, sexo, idade, quantidade nem se o procedimento existe na competência. O arquivo sai, mas pode voltar glosado. Sincronize em Radar SUS.
               </span>
             </div>
           )}
@@ -722,7 +722,7 @@ const Remessas: React.FC<{ data: BpaProducao; onChanged: () => void }> = ({ data
     return (
       <div className="panel bpa-empty">
         <strong>Nenhum arquivo gerado em {compLabel(data.competencia).toLowerCase()}</strong>
-        <span>Cada vez que você gera, a Atria guarda o arquivo exato, para baixar de novo quando precisar.</span>
+        <span>Cada vez que você gera, a Attria guarda o arquivo exato, para baixar de novo quando precisar.</span>
       </div>
     );
   }
@@ -860,7 +860,7 @@ const DadosRemessa: React.FC<{ data: BpaProducao; onChanged: () => void }> = ({ 
 
 /* ---------- Mapeamento (regra por campo, como no bpa_automatico) ---------- */
 
-const ORIGEM_LABEL: Record<BpaOrigem, string> = { pulso: "Da Atria", fixo: "Valor fixo", vazio: "Deixar vazio" };
+const ORIGEM_LABEL: Record<BpaOrigem, string> = { pulso: "Da Attria", fixo: "Valor fixo", vazio: "Deixar vazio" };
 
 const Mapeamento: React.FC<{ data: BpaProducao; onChanged: () => void }> = ({ data, onChanged }) => {
   const pref = data.prefeitura!;
@@ -895,7 +895,7 @@ const Mapeamento: React.FC<{ data: BpaProducao; onChanged: () => void }> = ({ da
   return (
     <div className="panel bpa-map">
       <p className="bpa-hint">
-        De onde sai cada campo do BPA-I de <strong>{pref.nome}</strong>. Já vem pronto: a Atria preenche com o que está no sistema (ficha, evolução, regra do procedimento, consulta).
+        De onde sai cada campo do BPA-I de <strong>{pref.nome}</strong>. Já vem pronto: a Attria preenche com o que está no sistema (ficha, evolução, regra do procedimento, consulta).
         Mude só se a prefeitura pedir diferente: valor fixo vale para todas as linhas; vazio deixa o campo em branco.
       </p>
       {blocos.map(([bloco, campos]) => (
@@ -908,7 +908,7 @@ const Mapeamento: React.FC<{ data: BpaProducao; onChanged: () => void }> = ({ da
                   <th>Campo</th>
                   <th>De onde vem</th>
                   <th>Valor</th>
-                  <th>Na Atria</th>
+                  <th>Na Attria</th>
                 </tr>
               </thead>
               <tbody>

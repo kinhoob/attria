@@ -1,5 +1,5 @@
 /**
- * Primeiro acesso: o dono entra e a Atria guia até a clínica dele estar pronta para atender.
+ * Primeiro acesso: o dono entra e a Attria guia até a clínica dele estar pronta para atender.
  *
  * Dois modos:
  *  - "criar": a pessoa só tem a clínica de exemplo (instalação nova). O assistente cria a clínica dela.

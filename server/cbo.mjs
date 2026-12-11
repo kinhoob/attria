@@ -62,7 +62,7 @@ export function listarCbosLiberados() {
 }
 
 export const CBO_FORA_DA_LISTA =
-  "Por enquanto a Atria cadastra médicos, dentistas e fisioterapeutas. Escolha o CBO na lista.";
+  "Por enquanto a Attria cadastra médicos, dentistas e fisioterapeutas. Escolha o CBO na lista.";
 
 export function formatCbo(value) {
   const code = normalizeCbo(value);

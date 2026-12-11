@@ -1,5 +1,5 @@
 /**
- * Pedágio da Atria: o que aparece na tela "Pedágio".
+ * Pedágio da Attria: o que aparece na tela "Pedágio".
  * Troque pelos seus dados. Enquanto tiver "SEU_" no valor, a tela avisa que falta configurar.
  */
 export const PEDAGIO = {

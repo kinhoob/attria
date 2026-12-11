@@ -75,7 +75,7 @@ export function generateAppointmentIcs({
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Atria//Agenda Clinica//PT-BR",
+    "PRODID:-//Attria//Agenda Clinica//PT-BR",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
